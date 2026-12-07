@@ -62,7 +62,7 @@ public class Timetable {
                     Coach coach = session.getCoach();
                     if (counts.containsKey(coach)) {
                         int oldCount = counts.get(coach);
-                        counts.put(coach, oldCount +1);
+                        counts.put(coach, oldCount + 1);
                     } else {
                         counts.put(coach, 1);
                     }
@@ -79,7 +79,7 @@ public class Timetable {
         return result;
     }
 
-    public static class CounterOfTrainings implements Comparable<CounterOfTrainings>{
+    public static class CounterOfTrainings implements Comparable<CounterOfTrainings> {
         private final Coach coach;
         private final int count;
 
@@ -95,6 +95,7 @@ public class Timetable {
         public Coach getCoach() {
             return coach;
         }
+        
         @Override
         public int compareTo(CounterOfTrainings other) {
             return Integer.compare(other.count, this.count);
