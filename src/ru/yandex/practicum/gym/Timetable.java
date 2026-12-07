@@ -95,7 +95,7 @@ public class Timetable {
         public Coach getCoach() {
             return coach;
         }
-        
+
         @Override
         public int compareTo(CounterOfTrainings other) {
             return Integer.compare(other.count, this.count);
